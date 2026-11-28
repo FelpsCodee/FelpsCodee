@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-135797](https://nvd.nist.gov/vuln/detail/CVE-2026-135797) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-24
+**CVE do dia:** [CVE-2026-136823](https://nvd.nist.gov/vuln/detail/CVE-2026-136823) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-25
 >
-> A vulnerability was identified in Volans NGFW Next-Generation Firewall r5.1. Impacted is the function exec of the file sslvpn/sslvpn_client.php of the component SSLVPN Client. Such manipulation of the argument img leads ...
+> A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command inj...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
