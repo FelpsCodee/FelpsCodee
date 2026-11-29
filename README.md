@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-136823](https://nvd.nist.gov/vuln/detail/CVE-2026-136823) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-25
+**CVE do dia:** [CVE-2026-137721](https://nvd.nist.gov/vuln/detail/CVE-2026-137721) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-27
 >
-> A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command inj...
+> A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit ...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
