@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-137721](https://nvd.nist.gov/vuln/detail/CVE-2026-137721) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-27
+**CVE do dia:** [CVE-2026-138004](https://nvd.nist.gov/vuln/detail/CVE-2026-138004) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-27
 >
-> A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit ...
+> A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the arg...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
