@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-138004](https://nvd.nist.gov/vuln/detail/CVE-2026-138004) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-27
+**CVE do dia:** [CVE-2026-138223](https://nvd.nist.gov/vuln/detail/CVE-2026-138223) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-29
 >
-> A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the arg...
+> A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the arg...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
