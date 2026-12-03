@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-138223](https://nvd.nist.gov/vuln/detail/CVE-2026-138223) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-29
+**CVE do dia:** [CVE-2026-138417](https://nvd.nist.gov/vuln/detail/CVE-2026-138417) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-30
 >
-> A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the arg...
+> A vulnerability was determined in Tenda AX9 22.03.01.46. This issue affects the function system of the file /goform/setMacFilterCfg of the component Web Management Backend. Executing a manipulation of the argument macFil...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
