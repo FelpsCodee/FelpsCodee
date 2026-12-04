@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-138417](https://nvd.nist.gov/vuln/detail/CVE-2026-138417) — `CVSS 10.0` · **CRITICA** · publicada em 2026-11-30
+**CVE do dia:** [CVE-2026-137285](https://nvd.nist.gov/vuln/detail/CVE-2026-137285) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-01
 >
-> A vulnerability was determined in Tenda AX9 22.03.01.46. This issue affects the function system of the file /goform/setMacFilterCfg of the component Web Management Backend. Executing a manipulation of the argument macFil...
+> Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain ...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
