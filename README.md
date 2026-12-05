@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-137285](https://nvd.nist.gov/vuln/detail/CVE-2026-137285) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-01
+**CVE do dia:** [CVE-2026-141353](https://nvd.nist.gov/vuln/detail/CVE-2026-141353) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-02
 >
-> Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain ...
+> NASA Trick Simulation Environment prior to version 25.1.0 enables the "variable server" function by default with no authentication or IP allowlisting. A remote, unauthenticated attacker who can secure a connection to a s...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
