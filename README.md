@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-141353](https://nvd.nist.gov/vuln/detail/CVE-2026-141353) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-02
+**CVE do dia:** [CVE-2026-133300](https://nvd.nist.gov/vuln/detail/CVE-2026-133300) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-04
 >
-> NASA Trick Simulation Environment prior to version 25.1.0 enables the "variable server" function by default with no authentication or IP allowlisting. A remote, unauthenticated attacker who can secure a connection to a s...
+> Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
