@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-133300](https://nvd.nist.gov/vuln/detail/CVE-2026-133300) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-04
+**CVE do dia:** [CVE-2026-89272](https://nvd.nist.gov/vuln/detail/CVE-2026-89272) — `CVSS 9.3` · **CRITICA** · publicada em 2026-12-05
 >
-> Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.
+> The WP-BusinessDirectory WordPress plugin through 4.0.2 does not perform authorization or nonce checks on one of its request handlers and does not sanitise request input used in a SQL statement, allowing unauthenticated ...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
