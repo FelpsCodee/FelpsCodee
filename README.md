@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-145650](https://nvd.nist.gov/vuln/detail/CVE-2026-145650) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-06
+**CVE do dia:** [CVE-2026-145767](https://nvd.nist.gov/vuln/detail/CVE-2026-145767) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-07
 >
-> pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabl...
+> A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be per...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
