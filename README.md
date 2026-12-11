@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-145767](https://nvd.nist.gov/vuln/detail/CVE-2026-145767) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-07
+**CVE do dia:** [CVE-2026-129558](https://nvd.nist.gov/vuln/detail/CVE-2026-129558) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-08
 >
-> A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be per...
+> Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-0...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
