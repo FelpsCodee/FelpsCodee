@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-129558](https://nvd.nist.gov/vuln/detail/CVE-2026-129558) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-08
+**CVE do dia:** [CVE-2026-118044](https://nvd.nist.gov/vuln/detail/CVE-2026-118044) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-09
 >
-> Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-0...
+> The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statemen...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
