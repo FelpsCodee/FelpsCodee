@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-118044](https://nvd.nist.gov/vuln/detail/CVE-2026-118044) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-09
+**CVE do dia:** [CVE-2026-148955](https://nvd.nist.gov/vuln/detail/CVE-2026-148955) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-10
 >
-> The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statemen...
+> A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
