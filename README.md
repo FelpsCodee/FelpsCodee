@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-148955](https://nvd.nist.gov/vuln/detail/CVE-2026-148955) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-10
+**CVE do dia:** [CVE-2026-129747](https://nvd.nist.gov/vuln/detail/CVE-2026-129747) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-11
 >
-> A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated...
+> The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacke...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
