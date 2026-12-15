@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-129747](https://nvd.nist.gov/vuln/detail/CVE-2026-129747) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-11
+**CVE do dia:** [CVE-2026-150421](https://nvd.nist.gov/vuln/detail/CVE-2026-150421) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-12
 >
-> The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacke...
+> A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication....
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
