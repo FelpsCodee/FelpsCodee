@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-150421](https://nvd.nist.gov/vuln/detail/CVE-2026-150421) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-12
+**CVE do dia:** [CVE-2026-150795](https://nvd.nist.gov/vuln/detail/CVE-2026-150795) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-14
 >
-> A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication....
+> A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack ...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
