@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-150795](https://nvd.nist.gov/vuln/detail/CVE-2026-150795) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-14
+**CVE do dia:** [CVE-2026-151681](https://nvd.nist.gov/vuln/detail/CVE-2026-151681) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-14
 >
-> A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack ...
+> In the Automation Portal Operator (APO), a user with access to portal resources can cause the operator to install the Red Hat Developer Hub operator cluster-wide. The core Ansible Automation Platform (AAP) operators have...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
