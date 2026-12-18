@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-151681](https://nvd.nist.gov/vuln/detail/CVE-2026-151681) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-14
+**CVE do dia:** [CVE-2026-152163](https://nvd.nist.gov/vuln/detail/CVE-2026-152163) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-15
 >
-> In the Automation Portal Operator (APO), a user with access to portal resources can cause the operator to install the Red Hat Developer Hub operator cluster-wide. The core Ansible Automation Platform (AAP) operators have...
+> A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os comma...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
