@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-152163](https://nvd.nist.gov/vuln/detail/CVE-2026-152163) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-15
+**CVE do dia:** [CVE-2026-153406](https://nvd.nist.gov/vuln/detail/CVE-2026-153406) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-16
 >
-> A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os comma...
+> A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of t...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
