@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-153406](https://nvd.nist.gov/vuln/detail/CVE-2026-153406) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-16
+**CVE do dia:** [CVE-2026-150543](https://nvd.nist.gov/vuln/detail/CVE-2026-150543) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-17
 >
-> A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPasswordCfg of the file /tmp/loginAuth of the component Page Authentication. The manipulation of t...
+> Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address. This issue affects Apache Traff...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
