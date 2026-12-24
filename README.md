@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-115258](https://nvd.nist.gov/vuln/detail/CVE-2026-115258) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-20
+**CVE do dia:** [CVE-2026-155389](https://nvd.nist.gov/vuln/detail/CVE-2026-155389) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-21
 >
-> The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, wh...
+> Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/server/fireshare/auth.py for the username field, allowing authentication bypass and directory enu...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
