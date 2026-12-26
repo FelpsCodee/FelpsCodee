@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-156911](https://nvd.nist.gov/vuln/detail/CVE-2026-156911) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-22
+**CVE do dia:** [CVE-2026-158537](https://nvd.nist.gov/vuln/detail/CVE-2026-158537) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-23
 >
-> A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryp...
+> A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in i...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
