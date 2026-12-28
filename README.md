@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-158537](https://nvd.nist.gov/vuln/detail/CVE-2026-158537) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-23
+**CVE do dia:** [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-26
 >
-> A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in i...
+> Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration d...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
