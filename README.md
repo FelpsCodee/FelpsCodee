@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-26
+**CVE do dia:** [CVE-2026-160415](https://nvd.nist.gov/vuln/detail/CVE-2026-160415) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-26
 >
-> Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration d...
+> Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject s...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
