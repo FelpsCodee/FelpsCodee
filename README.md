@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-160415](https://nvd.nist.gov/vuln/detail/CVE-2026-160415) — `CVSS 9.8` · **CRITICA** · publicada em 2026-12-26
+**CVE do dia:** [CVE-2026-160317](https://nvd.nist.gov/vuln/detail/CVE-2026-160317) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-27
 >
-> Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject s...
+> A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Rem...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
