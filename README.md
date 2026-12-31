@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-160317](https://nvd.nist.gov/vuln/detail/CVE-2026-160317) — `CVSS 10.0` · **CRITICA** · publicada em 2026-12-27
+**CVE do dia:** [CVE-2026-160913](https://nvd.nist.gov/vuln/detail/CVE-2026-160913) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-28
 >
-> A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Rem...
+> Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' bac...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
