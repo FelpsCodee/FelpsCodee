@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-160913](https://nvd.nist.gov/vuln/detail/CVE-2026-160913) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-28
+**CVE do dia:** [CVE-2026-161499](https://nvd.nist.gov/vuln/detail/CVE-2026-161499) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-29
 >
-> Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' bac...
+> A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_ur...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
