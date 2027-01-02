@@ -102,9 +102,9 @@ desenvolvimento — testar não só se funciona, mas se resiste.
 ### `> tail -f /var/log/vuln_feed.log`
 
 <!--CVE:START-->
-**CVE do dia:** [CVE-2026-161499](https://nvd.nist.gov/vuln/detail/CVE-2026-161499) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-29
+**CVE do dia:** [CVE-2026-162178](https://nvd.nist.gov/vuln/detail/CVE-2026-162178) — `CVSS 9.9` · **CRITICA** · publicada em 2026-12-30
 >
-> A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_ur...
+> A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based...
 <!--CVE:END-->
 
 > Atualizado automaticamente todo dia via GitHub Actions, consumindo a API do NVD.
